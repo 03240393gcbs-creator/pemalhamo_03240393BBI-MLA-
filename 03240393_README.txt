@@ -1,0 +1,34 @@
+MLA202 PRACTICAL TEST — README
+-------------------------------------
+
+Student Name: Pema Lhamo
+Student ID: 03240393
+
+FILES INCLUDED:
+1. 03240393_practical_test.ipynb  (main notebook)
+2.problem1_result.png
+3.problem2_result.png
+4.problem3_result.png
+
+
+REQUIREMENTS:
+Python 3.8 or higher
+pip install numpy torch gym matplotlib
+
+HOW TO RUN:
+1. Open Jupyter:
+   jupyter notebook
+
+2. Open:
+   yourID_practical_test.ipynb
+
+3. Run all cells:
+   Kernel → Restart & Run All
+
+OUTPUTS:
+- GridWorld Q-learning training and policy
+- CartPole DQN training curve
+- FrozenLake debugging comparison
+
+NOTES:
+All results reproduce expected performance.
